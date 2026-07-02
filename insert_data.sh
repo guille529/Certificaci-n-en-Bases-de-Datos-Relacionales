@@ -20,7 +20,8 @@ do
       INSERT_WINNER_RESULT=$($PSQL "INSERT INTO teams(name) VALUES('$WINNER')")
       if [[ $INSERT_WINNER_RESULT == "INSERT 0 1" ]]
       then
-        echo "Inserted team: $WINNER"
+        echo 
+        "Inserted team: $WINNER"
       fi
       WINNER_ID=$($PSQL "SELECT team_id FROM teams WHERE name='$WINNER'")
     fi
